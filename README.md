@@ -2,7 +2,7 @@
 
 **Find out which supplements you actually need: what the evidence says, what food or habits could replace, and how to take the rest safely together.**
 
-**[Try the demo →](https://melaniebinder.github.io/supplement-stack-case-study/)** Click an example to see results instantly.
+**[Try the demo →](https://melaniebinder.github.io/Supplement-Stack-Checker/)** Click an example to see results instantly.
 
 ![Results for an example user who takes thyroid medication and an antidepressant: three flags to discuss with a pharmacist, one opened to its source quote, and a daily schedule](images/results.png)
 
